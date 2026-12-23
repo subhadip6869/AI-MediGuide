@@ -23,9 +23,12 @@
   },
   "homepage": "https://github.com/subhadip6869/AI-MediGuide#readme",
   "dependencies": {
-    "@google/generative-ai": "^0.17.1",
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "hbs": "^4.2.0"
+    "@google/generative-ai": "^0.17.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "hbs": "^4.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
